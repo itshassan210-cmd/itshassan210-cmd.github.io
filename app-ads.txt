@@ -1,1 +1,2 @@
-google.com, pub-9829538442571330, DIRECT, f08c47fec0942fa0
+startapp.com, 177275355, DIRECT
+start.io, 177275355, DIRECT
